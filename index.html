@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nubit — software de operación, Arequipa</title>
+  <meta name="description" content="Estudio de software en Arequipa. Facturación electrónica SUNAT, hosting, y un stack Symfony + React para sistemas de administración.">
+  <link rel="canonical" href="https://nubitio.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="stamp" aria-hidden="true">Nubit · Arequipa · Perú</div>
+
+  <header class="mast">
+    <p class="wordmark"><a href="/">Nubit</a></p>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#stack">Stack</a>
+      <a href="https://github.com/nubitio">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="lead">
+      <h1>Software de operación para empresas que facturan y no pueden parar.</h1>
+      <p class="deck">Estudio en Arequipa. Hacemos el sistema que corre el día a día: comprobantes SUNAT, servidores, y paneles de administración que se arman en horas, no en trimestres.</p>
+    </section>
+
+    <section id="productos" class="catalog">
+      <h2>Qué entregamos</h2>
+      <article>
+        <h3><a href="https://efact.app">eFact</a></h3>
+        <p>Facturación electrónica para Perú. CPE, POS, impresora térmica y balanza. El negocio sigue cobrando mientras el software se pone al día con SUNAT.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/nubitio/nubit-agent">Hosting</a></h3>
+        <p>Sitios, PHP-FPM, Caddy y bases en servidores propios. Un agente en Go en la máquina; un panel para clientes, dominios y provisionamiento.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/nubitio/nubit-skeleton">Stack Nubit</a></h3>
+        <p>Symfony 7 + API Platform + React admin. Anotás una entidad y tenés grilla, filtros, formularios y auth. Para ERP, POS e industria.</p>
+      </article>
+    </section>
+
+    <section id="stack" class="stack">
+      <h2>Código abierto</h2>
+      <p>El admin stack es público. Los paquetes viven en Composer y npm; el lugar de issues y PRs es el repo canónico, no los splits de Packagist.</p>
+      <ul>
+        <li>
+          <a href="https://github.com/nubitio/nubit-skeleton">nubit-skeleton</a>
+          <span>Plantilla. <code>gh repo create mi-app --template nubitio/nubit-skeleton</code></span>
+        </li>
+        <li>
+          <a href="https://github.com/nubitio/nubit-symfony">nubit-symfony</a>
+          <span>PHP: platform, admin-bundle, tenant, workflow, sequence.</span>
+        </li>
+        <li>
+          <a href="https://github.com/nubitio/nubit-react">nubit-react</a>
+          <span><code>@nubitio/react-admin</code> y el resto de paquetes frontend.</span>
+        </li>
+        <li>
+          <a href="https://github.com/nubitio/nubit-agent">nubit-agent</a>
+          <span>Agente de infraestructura en el VPS.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="where">
+      <h2>Dónde estamos</h2>
+      <p>Arequipa, Perú. Trabajo de cliente en privado; el stack y el agente, en público.</p>
+      <p>
+        <a href="https://github.com/nubitio">github.com/nubitio</a>
+        ·
+        <a href="https://efact.app">efact.app</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nubit. No hay formulario: el contacto comercial va por el producto o por GitHub.</p>
+  </footer>
+</body>
+</html>
