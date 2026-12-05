@@ -1,5 +1,5 @@
 # nubitio.github.io
 
-Sitio público de [Nubit](https://nubitio.github.io). HTML estático, GitHub Pages desde `main`.
+Redirección a [nubit.io](https://nubit.io), el sitio de Nubit Labs. El sitio se mantiene en `nubitio/nubit-labs-landing`.
 
-Cuando el dominio `nubit.io` tenga TLS, agregá un archivo `CNAME` con esa línea y apuntá DNS al Pages de la org.
+`index.html` y `404.html` son el mismo archivo, para que cualquier ruta antigua también redirija. GitHub Pages publica desde `main`.
